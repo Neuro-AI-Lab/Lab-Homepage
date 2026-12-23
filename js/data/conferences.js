@@ -1,4 +1,4 @@
-/* 학회 마감일 데이터 (작성 기준일: 2026-12-10, 재조사: 2026-12-17)
+/* 학회 마감일 데이터 (작성 기준일: 2026-12-10, 재조사: 2026-12-23)
  *
  * deadline / abstract : 마감 시각을 "현지 기준 + UTC 오프셋"이 포함된 ISO 형식으로 적습니다.
  *                       (AoE = UTC-12:00, PT = 겨울 -08:00 / 여름 -07:00). 화면에는 한국시간(KST)으로 자동 변환됩니다.
@@ -11,7 +11,7 @@
  * 새 학회 추가: upcoming 배열에 한 줄 추가 → 마감일 순 정렬·D-day·KST 변환은 자동입니다.
  */
 window.LAB_CONFERENCES = {
-  updated: "2026-12-17",
+  updated: "2026-12-23",
 
   /* 2027년 개최 학회 + 2027년에 마감되는 학회 */
   upcoming: [
@@ -86,7 +86,7 @@ window.LAB_CONFERENCES = {
     { short: "ACL", year: 2027, full: "Annual Meeting of the Association for Computational Linguistics (via ARR)", area: ["NLP"], lab: true,
       deadline: "2027-01-04T23:59:59-12:00", tz: "AoE",
       confDate: "Aug 20–22, 2027", place: "Kyoto, Japan", link: "https://2027.aclweb.org/", status: "confirmed", source: "web",
-      note: "ARR 제출 마감 · 커밋 마감 2027-03-15 · 채택 통보 5/7 · 튜토리얼 8/17, 워크숍 8/18–19" },
+      note: "ARR 제출 마감 · 리버탈 2/18 · 커밋 마감 2027-03-15 · 채택 통보 5/7 · 튜토리얼 8/17, 워크숍 8/18–19" },
     { short: "IJCAI", year: 2027, full: "International Joint Conference on Artificial Intelligence", area: ["ML"],
       abstract: "2027-01-04T23:59:59-12:00", deadline: "2027-01-11T23:59:59-12:00", tz: "AoE",
       confDate: "Aug 7–13, 2027", place: "Kyoto, Japan", link: "https://2027.ijcai.org/", status: "confirmed", source: "ccfddl",
@@ -123,6 +123,10 @@ window.LAB_CONFERENCES = {
       abstract: "2027-03-01T23:59:59-12:00", deadline: "2027-03-08T23:59:59-12:00", tz: "AoE",
       confDate: "Oct 4–6, 14–15, 2027", place: "Online (전면 가상 개최)", link: "https://www.icpr2027.com/", status: "tentative", source: "web",
       note: "공식 사이트도 모든 일정을 잠정으로 표기 · 논문 등록 3/1 · 기존 트래커의 1/13·Lyon 표기는 ICPR 2026 정보" },
+    { short: "ICCV", year: 2027, full: "IEEE/CVF International Conference on Computer Vision", area: ["CV"],
+      abstract: "2027-03-04T23:59:59-12:00", deadline: "2027-03-11T23:59:59-12:00", tz: "AoE",
+      confDate: "Oct 3–7, 2027", place: "Hong Kong Convention and Exhibition Centre, Hong Kong", link: "https://iccv.thecvf.com/Conferences/2027/Dates", status: "confirmed", source: "web",
+      note: "논문 등록(enrollment) 3/4 · 리버탈 5/5–12 · 최종 결과 6/9 · 본회의 10/5–7, 워크숍·튜토리얼 10/3–4" },
     { short: "ACL", year: 2027, full: "Annual Meeting of the ACL: ARR 리뷰를 받은 논문의 커밋 마감", area: ["NLP"], lab: true,
       deadline: "2027-03-15T23:59:59-12:00", tz: "AoE",
       confDate: "Aug 20–22, 2027", place: "Kyoto, Japan", link: "https://2027.aclweb.org/", status: "confirmed", source: "web",
@@ -134,6 +138,10 @@ window.LAB_CONFERENCES = {
     { short: "ICIP", year: 2027, full: "IEEE International Conference on Image Processing", area: ["CV", "SP"],
       deadline: "2027-03-31T23:59:59-12:00", tz: "AoE",
       confDate: "Nov 29 – Dec 3, 2027", place: "Singapore", link: "https://2027.ieeeicip.org/", status: "confirmed", source: "ccfddl" },
+    { short: "EMNLP", year: 2027, full: "Conference on Empirical Methods in Natural Language Processing (via ARR)", area: ["NLP"],
+      deadline: "2027-04-05T23:59:59-12:00", tz: "AoE",
+      confDate: "Nov 2–7, 2027", place: "Barceló Maya Riviera, Mexico", link: "https://2027.emnlp.org/", status: "confirmed", source: "web",
+      note: "ARR 제출 마감(공식 사이트는 날짜만 공지, 시각은 ARR 관례인 AoE) · 커밋 마감 등 나머지 일정 미공지" },
     { short: "ECAI", year: 2027, full: "European Conference on Artificial Intelligence", area: ["ML"],
       abstract: "2027-04-26T23:59:59-12:00", deadline: "2027-04-30T23:59:59-12:00", tz: "AoE",
       confDate: "Oct 4–7, 2027", place: "Athens, Greece", link: "https://ecai2027.org/", status: "confirmed", source: "ccfddl" },
@@ -143,13 +151,10 @@ window.LAB_CONFERENCES = {
       note: "공식 사이트도 잠정 일정으로 표기" },
 
     /* ── 마감일 미공지: 공식 발표가 나오면 deadline·tz를 채우고 status를 confirmed로 바꿉니다 ── */
-    { short: "ICCV", year: 2027, full: "IEEE/CVF International Conference on Computer Vision", area: ["CV"],
-      deadline: "", tz: "",
-      confDate: "Oct 3–7, 2027", place: "Hong Kong Convention and Exhibition Centre, Hong Kong", link: "https://iccv.thecvf.com/Conferences/2027", status: "tba", source: "web",
-      note: "본회의 10/5–7, 워크숍·튜토리얼 10/3–4" },
     { short: "ITC-CSCC", year: 2027, full: "International Technical Conference on Circuits/Systems, Computers and Communications", area: ["SP"], lab: true,
       deadline: "", tz: "",
-      confDate: "", place: "", link: "", status: "tba", source: "" },
+      confDate: "Jul 6–9, 2027", place: "Paradise Hotel Busan, Korea", link: "https://www.theieie.org/", status: "tba", source: "web",
+      note: "개최 일정·장소는 대한전자공학회 학술행사 안내 기준 · 논문 마감 미공지" },
     { short: "ACM MM", year: 2027, full: "ACM International Conference on Multimedia", area: ["CV", "SP"],
       deadline: "", tz: "",
       confDate: "Nov 8–12, 2027", place: "AsiaWorld-Expo, Hong Kong", link: "https://2027.acmmm.org/", status: "tba", source: "web" },
@@ -171,10 +176,6 @@ window.LAB_CONFERENCES = {
       deadline: "", tz: "",
       confDate: "", place: "", link: "https://www.theieie.org/", status: "tba", source: "",
       note: "참고: 2026년은 6/23–26 제주 개최" },
-    { short: "EMNLP", year: 2027, full: "Conference on Empirical Methods in Natural Language Processing (via ARR)", area: ["NLP"],
-      deadline: "", tz: "",
-      confDate: "Early Nov 2027 (잠정)", place: "Mexico / Central America (잠정)", link: "https://2027.emnlp.org/", status: "tba", source: "web",
-      note: "개최 시기·지역은 ACL 공동 워크숍 공고 기준 잠정" },
     { short: "ICONIP", year: 2027, full: "International Conference on Neural Information Processing", area: ["ML"],
       deadline: "", tz: "",
       confDate: "", place: "", link: "", status: "tba", source: "" },
