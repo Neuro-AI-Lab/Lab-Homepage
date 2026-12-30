@@ -6,6 +6,7 @@
   const M = window.LAB_MEMBERS;
   const PUBS = window.LAB_PUBLICATIONS;
   const CONF = window.LAB_CONFERENCES;
+  const JR = window.LAB_JOURNALS || { list: [] };
   const main = document.getElementById("main");
 
   /* ── helpers ─────────────────────────────────── */
@@ -144,6 +145,11 @@
   /* deadline이 비어 있으면 마감일 미공지(tba)로 다룸 */
   CONF.upcoming.forEach((c) => { c.d = c.deadline ? new Date(c.deadline) : null; c.a = c.abstract ? new Date(c.abstract) : null; if (!c.d) c.status = "tba"; });
   CONF.legacy.forEach((c) => { c.d = new Date(c.deadline); c.status = "legacy"; });
+  /* 학회 등급: CORE A* = Top-tier */
+  const RANKS = CONF.ranks || {};
+  CONF.upcoming.concat(CONF.legacy).forEach((c) => { c.rank = RANKS[c.short] || null; c.top = !!(c.rank && c.rank.core === "A*"); });
+  const topBadge = (c) => (c.top ? ' <span class="top" title="CORE A* 등급 학회">Top-tier</span>' : "");
+  const rankStr = (r) => (r ? [r.core && `CORE ${r.core}`, r.ccf && `CCF ${r.ccf}`].filter(Boolean).join(" · ") : "");
 
   function gcal(c) {
     const fmt = (d) => d.toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, "");
@@ -165,10 +171,10 @@
     return `<article class="dl${past ? " is-past" : ""}">
       <div class="dday ${dd.cls}">${dd.label}${dd.sub ? `<small>${dd.sub}</small>` : ""}</div>
       <div>
-        <div class="nm"><b>${esc(c.short)} ${esc(c.year)}${c.lab ? ' <span class="star" title="연구실 주요 학회">★</span>' : ""}</b>
+        <div class="nm"><b>${esc(c.short)} ${esc(c.year)}${c.lab ? ' <span class="star" title="연구실 주요 학회">★</span>' : ""}</b>${topBadge(c)}
           ${tba ? "" : `<span class="st ${c.status}">${STATUS[c.status] || ""}</span>`}${areas}</div>
         ${c.full ? `<div class="full">${esc(c.full)}</div>` : ""}
-        <div class="info"><span><span class="muted">개최</span> ${esc(c.confDate || "미정")}</span><span><span class="muted">장소</span> ${esc(c.place || "미정")}</span></div>
+        <div class="info"><span><span class="muted">개최</span> ${esc(c.confDate || "미정")}</span><span><span class="muted">장소</span> ${esc(c.place || "미정")}</span>${rankStr(c.rank) ? `<span><span class="muted">등급</span> ${esc(rankStr(c.rank))}</span>` : ""}</div>
         ${c.note ? `<div class="note">※ ${esc(c.note)}</div>` : ""}
         <div class="acts">${acts.join("")}</div>
       </div>
@@ -249,7 +255,7 @@
         <ul class="mini-dl">
           ${upcoming.map((c) => { const dd = dday(c.d); return `<li>
             <span class="dday ${dd.cls}">${dd.label}</span>
-            <span><b>${esc(c.short)} ${c.year}</b>${c.lab ? ' <span class="star" title="연구실 주요 학회">★</span>' : ""} <span class="st ${c.status}">${STATUS[c.status]}</span><br><span class="s">${esc(c.place || "")}</span></span>
+            <span><b>${esc(c.short)} ${c.year}</b>${c.lab ? ' <span class="star" title="연구실 주요 학회">★</span>' : ""}${topBadge(c)} <span class="st ${c.status}">${STATUS[c.status]}</span><br><span class="s">${esc(c.place || "")}</span></span>
             <span class="k">${kstDate(c.d)}<br><span class="s">${kstTime(c.d)} KST</span></span></li>`; }).join("")}
         </ul>
       </div>
@@ -579,7 +585,7 @@
       </div></section></div>`;
   }
 
-  const confState = { tab: "up", area: "", lab: false, hideEst: false };
+  const confState = { tab: "up", area: "", lab: false, top: false, hideEst: false };
   function pageConference() {
     const n = now();
     const up = CONF.upcoming.filter((c) => c.d && c.d >= n);
@@ -595,7 +601,7 @@
         <div class="dl-top">
           ${next ? `<div class="next-card">
             <div class="big ${ddN.cls}">${ddN.label}<small>가장 가까운 마감</small></div>
-            <div><h3>${esc(next.short)} ${next.year}${next.lab ? ' <span class="star" title="연구실 주요 학회">★</span>' : ""}</h3>
+            <div><h3>${esc(next.short)} ${next.year}${next.lab ? ' <span class="star" title="연구실 주요 학회">★</span>' : ""}${topBadge(next)}</h3>
               <p>${kstDate(next.d)} ${kstTime(next.d)} KST</p>
               <p class="count" id="countdown"></p>
               ${nextLab && nextLab !== next ? `<p class="lab-next">연구실 주요 학회 중 다음 마감은 <b>${esc(nextLab.short)} ${nextLab.year}</b>, ${kstDate(nextLab.d)} (${dday(nextLab.d).label})</p>` : ""}
@@ -604,6 +610,7 @@
             <div class="lg-row"><b>D-day</b><span class="dday u1">7일 미만</span><span class="dday u2">30일 미만</span><span class="dday u3">90일 미만</span><span class="dday u4">90일 이상</span></div>
             <div class="lg-row"><b>일정</b><span class="g"><span class="st confirmed">확정</span>공식 발표</span><span class="g"><span class="st tentative">잠정</span>비공식, 잠정</span><span class="g"><span class="st tba">미공지</span>마감일 발표 전</span></div>
             <div class="lg-row"><b><span class="star">★</span></b><span>연구실이 최근 논문을 냈거나 준비 중인 학회</span></div>
+            <div class="lg-row"><b><span class="top">Top-tier</span></b><span>CORE 등급 A* 학회 (CORE: 호주 컴퓨터 학회 평가, A* = 최상위)</span></div>
           </div>
         </div>
 
@@ -611,24 +618,63 @@
           <button data-tab="up" class="${confState.tab === "up" ? "on" : ""}">다가오는 마감<span class="c">${up.length + tbaN}</span></button>
           <button data-tab="year" class="${confState.tab === "year" ? "on" : ""}">2027 월별 보기</button>
           <button data-tab="past" class="${confState.tab === "past" ? "on" : ""}">지난 마감<span class="c">${past.length + CONF.legacy.length}</span></button>
+          <button data-tab="jr" class="${confState.tab === "jr" ? "on" : ""}">주요 저널<span class="c">${JR.list.length}</span></button>
         </div>
         <div class="chips-filter" id="cf">
           <button data-area="" class="${!confState.area ? "on" : ""}">전체</button>
           ${areas.map((a) => `<button data-area="${a}" class="${confState.area === a ? "on" : ""}">${AREA[a]}</button>`).join("")}
           <span class="sep"></span>
           <button data-lab="1" class="star-btn star ${confState.lab ? "on" : ""}">★ 연구실 주요 학회</button>
+          <button data-top="1" class="top-btn ${confState.top ? "on" : ""}">Top-tier만</button>
           <label><input type="checkbox" id="hide-est" ${confState.hideEst ? "checked" : ""}> 마감일 미공지 숨기기</label>
         </div>
         <div id="conf-body"></div>
 
         <div class="source-note">
           출처: ${ext("https://ccfddl.github.io/", "ccfddl")} 공개 데이터, 기존 홈페이지에 넣어 두었던 ${ext("https://nunoduarte.github.io/deadlines/", "AI Conference Deadlines")} 목록과 그 변경 이력, 각 학회 공식 사이트 (${esc(CONF.updated)} 기준).
+          학회 등급(CORE·CCF)은 ccfddl 데이터에 수록된 값입니다. 저널 IF는 각 저널 공식 페이지(IEEE Xplore 등) 기준이며, 확인하지 못한 저널은 연구실 논문 기록의 값을 적었습니다 (${esc(JR.updated || "")} 기준).
           <b>미공지</b> 학회는 공식 마감일이 발표되면 채워 넣습니다. 투고 전에는 공식 CFP를 꼭 다시 확인하세요.
         </div>
       </section></div>`;
   }
   function confFilter(list) {
-    return list.filter((c) => (!confState.area || (c.area || []).includes(confState.area)) && (!confState.lab || c.lab) && (!confState.hideEst || c.status !== "tba"));
+    return list.filter((c) => (!confState.area || (c.area || []).includes(confState.area)) && (!confState.lab || c.lab) && (!confState.top || c.top) && (!confState.hideEst || c.status !== "tba"));
+  }
+  /* 주요 저널: IF 높은 순, 진행 중인 특집호 마감을 D-day로 표시 */
+  function labJournalCount(j) {
+    if (!j.match) return 0;
+    const m = j.match.toLowerCase();
+    return (PUBS.ij || []).filter((p) => p.lab !== false && String(p.venue || "").toLowerCase().includes(m)).length;
+  }
+  function journalsHTML() {
+    const n = now();
+    const list = JR.list.filter((j) => !confState.area || (j.area || []).includes(confState.area))
+      .map((j) => ({ ...j, labN: labJournalCount(j), si: (j.special || []).map((s) => ({ ...s, d: new Date(s.deadline) })).filter((s) => s.d >= n).sort((a, b) => a.d - b.d) }))
+      .filter((j) => !confState.lab || j.labN > 0)
+      .sort((a, b) => (parseFloat(b.IF) || 0) - (parseFloat(a.IF) || 0));
+    const siN = list.reduce((k, j) => k + j.si.length, 0);
+    const head = `<p class="muted small">연구실 연구 분야(뇌파·생체신호·감정 인식·AI)와 관련된 주요 저널을 IF 높은 순으로 모았습니다. 저널은 상시 투고이고, 진행 중인 특집호(Special Issue)가 있으면 마감일을 함께 보여 줍니다.${confState.lab ? " ★ 필터: 연구실이 논문을 낸 저널만 표시 중입니다." : ""}${confState.top ? " Top-tier 필터는 학회에만 적용됩니다." : ""} 진행 중인 특집호 ${siN}건.</p>`;
+    if (!list.length) return head + `<div class="empty">조건에 맞는 저널이 없습니다.</div>`;
+    return head + list.map((j) => {
+      const areas = (j.area || []).length ? `<span class="area">${j.area.map((a) => esc(AREA[a] || a)).join(", ")}</span>` : "";
+      const si = j.si.map((s) => { const dd = dday(s.d); return `<div class="si">
+          <span class="dday ${dd.cls}">${dd.label}</span>
+          <div><div class="si-t">특집호 · ${esc(s.title)}</div>
+            <div class="si-m">마감 ${kstDate(s.d)} ${kstTime(s.d)} KST <span class="muted">(원본 ${esc(origStr(s.deadline, s.tz))})</span>${s.note ? ` · ${esc(s.note)}` : ""}</div>
+            <div class="acts">${ext(s.link, "특집호 안내")}${ext(gcal({ short: j.short, year: "특집호", full: s.title, deadline: s.deadline, tz: s.tz, link: s.link, d: s.d }), "구글 캘린더에 추가")}</div></div>
+        </div>`; }).join("");
+      return `<article class="dl jr">
+        <div class="if"><b>${esc(j.IF || "–")}</b><small>IF</small></div>
+        <div>
+          <div class="nm"><b>${esc(j.short)}</b>${j.labN ? ` <span class="star" title="연구실 게재 저널">★</span>` : ""}${areas}</div>
+          <div class="full">${esc(j.full)}</div>
+          <div class="info"><span><span class="muted">출판</span> ${esc(j.publisher || "")}</span>${j.labN ? `<span><span class="muted">연구실 게재</span> ${j.labN}편</span>` : ""}<span><span class="muted">IF 출처</span> ${esc(j.ifSrc || "")}</span></div>
+          ${j.scope ? `<div class="scope">${esc(j.scope)}</div>` : ""}
+          <div class="acts">${ext(j.link, "저널 홈")}</div>
+          ${si}
+        </div>
+      </article>`;
+    }).join("");
   }
   function renderConf() {
     const box = document.getElementById("conf-body");
@@ -650,8 +696,10 @@
         const items = list.filter((c) => kstYM(c.d).m === i + 1).sort((a, b) => a.d - b.d);
         const isNow = curYM.y === 2027 && curYM.m === i + 1;
         return `<div class="ym${isNow ? " now" : ""}"><h4>${i + 1}월<span>${items.length ? items.length + "개" : ""}</span></h4>
-          ${items.length ? `<ul>${items.map((c) => `<li class="${c.d < n ? "past" : ""}"><span class="d">${kstParts(c.d).day}일</span><span>${c.lab ? '<span class="star">★</span> ' : ""}${esc(c.short)} ${c.year !== 2027 ? `<span class="e">'${String(c.year).slice(2)}</span>` : ""}${c.status === "tentative" ? ' <span class="e">(잠정)</span>' : ""}</span></li>`).join("")}</ul>` : `<div class="none">—</div>`}</div>`;
+          ${items.length ? `<ul>${items.map((c) => `<li class="${c.d < n ? "past" : ""}"><span class="d">${kstParts(c.d).day}일</span><span>${c.lab ? '<span class="star">★</span> ' : ""}${esc(c.short)}${c.top ? ' <span class="top sm" title="CORE A*">T</span>' : ""} ${c.year !== 2027 ? `<span class="e">'${String(c.year).slice(2)}</span>` : ""}${c.status === "tentative" ? ' <span class="e">(잠정)</span>' : ""}</span></li>`).join("")}</ul>` : `<div class="none">—</div>`}</div>`;
       }).join("")}</div>`;
+    } else if (confState.tab === "jr") {
+      box.innerHTML = journalsHTML();
     } else {
       const past27 = confFilter(CONF.upcoming.filter((c) => c.d && c.d < n)).sort((a, b) => b.d - a.d);
       const legacy = confFilter(CONF.legacy).sort((a, b) => b.d - a.d);
@@ -662,12 +710,18 @@
         ${legacy.map(dlRow).join("") || '<div class="empty">—</div>'}`;
     }
   }
+  /* 저널 탭에서는 학회 전용 필터(Top-tier, 미공지 숨기기, 국내학회)를 숨김 */
+  function syncConfFilters() {
+    const jr = confState.tab === "jr";
+    document.querySelectorAll('#cf button[data-top], #cf button[data-area="KR"], #cf label').forEach((el) => { el.hidden = jr; });
+  }
   let cdTimer = null;
   function bindConf() {
     document.querySelectorAll(".dl-tabs button").forEach((b) => b.addEventListener("click", () => {
       confState.tab = b.dataset.tab;
       history.replaceState(null, "", confState.tab === "up" ? "#/conference" : `#/conference/${confState.tab}`);
       document.querySelectorAll(".dl-tabs button").forEach((x) => x.classList.toggle("on", x === b));
+      syncConfFilters();
       renderConf();
     }));
     document.querySelectorAll("#cf button[data-area]").forEach((b) => b.addEventListener("click", () => {
@@ -677,7 +731,10 @@
     }));
     const lb = document.querySelector("#cf button[data-lab]");
     lb.addEventListener("click", () => { confState.lab = !confState.lab; lb.classList.toggle("on", confState.lab); renderConf(); });
+    const tb = document.querySelector("#cf button[data-top]");
+    tb.addEventListener("click", () => { confState.top = !confState.top; tb.classList.toggle("on", confState.top); renderConf(); });
     document.getElementById("hide-est").addEventListener("change", (e) => { confState.hideEst = e.target.checked; renderConf(); });
+    syncConfFilters();
     renderConf();
     const next = CONF.upcoming.filter((c) => c.d && c.d >= now()).sort((a, b) => a.d - b.d)[0];
     const el = document.getElementById("countdown");
@@ -755,7 +812,7 @@
         break;
       case "contact": html = pageContact(); title = "Contact"; break;
       case "conference":
-        confState.tab = p1 === "year" || p1 === "past" ? p1 : "up";
+        confState.tab = p1 === "year" || p1 === "past" || p1 === "jr" ? p1 : "up";
         html = pageConference(); after = bindConf; title = "Conference Deadlines"; break;
       default: html = pageNotFound();
     }

@@ -7,11 +7,27 @@
  * area     : ML(머신러닝·AI) CV(컴퓨터비전) SP(음성·신호처리) BIO(의공학·헬스케어) NLP HCI DM(데이터마이닝) RO(로보틱스) KR(국내학회)
  * lab      : true = 연구실 주요 투고 학회 (★ 표시, 최근 발표했거나 준비 중인 학회)
  * source   : ccfddl(ccfddl.github.io 공개 데이터) · tracker(기존 홈페이지에 임베드된 nunoduarte 트래커) · web(학회 공식 사이트·안내 검색)
+ * ranks    : 학회 등급 (약칭 기준, 같은 약칭의 모든 연도에 적용). core = CORE 등급(A*·A·B·C), ccf = CCF 등급(A·B·C).
+ *            core가 "A*"인 학회는 화면에 'Top-tier'로 표시됩니다. 출처: ccfddl 데이터에 수록된 등급 (2026-12-30 확인).
  *
  * 새 학회 추가: upcoming 배열에 한 줄 추가 → 마감일 순 정렬·D-day·KST 변환은 자동입니다.
  */
 window.LAB_CONFERENCES = {
   updated: "2026-12-29",
+
+  /* 학회 등급: core "A*" = Top-tier. 등급 정보가 없는 학회(국내 학회, EMBC, ISBI 등)는 비워 둠 */
+  ranks: {
+    KDD: { core: "A*", ccf: "A" }, AAAI: { core: "A*", ccf: "A" }, CHI: { core: "A*", ccf: "A" }, ICRA: { core: "A*", ccf: "B" },
+    ICLR: { core: "A*", ccf: "A" }, WWW: { core: "A*", ccf: "A" }, CVPR: { core: "A*", ccf: "A" }, RSS: { core: "A*", ccf: "" },
+    ACL: { core: "A*", ccf: "A" }, IJCAI: { core: "A*", ccf: "B" }, ICML: { core: "A*", ccf: "A" }, ICCV: { core: "A*", ccf: "A" },
+    EMNLP: { core: "A*", ccf: "B" }, ICDM: { core: "A*", ccf: "B" }, "ACM MM": { core: "A*", ccf: "A" }, NeurIPS: { core: "A*", ccf: "A" },
+    WACV: { core: "A", ccf: "" }, IUI: { core: "A", ccf: "B" }, AISTATS: { core: "A", ccf: "C" }, NAACL: { core: "A", ccf: "B" },
+    ICME: { core: "A", ccf: "B" }, Interspeech: { core: "A", ccf: "B" }, MICCAI: { core: "A", ccf: "B" }, IROS: { core: "A", ccf: "C" },
+    ECAI: { core: "A", ccf: "B" }, BMVC: { core: "A", ccf: "C" },
+    ICASSP: { core: "B", ccf: "B" }, FG: { core: "B", ccf: "C" }, IJCNN: { core: "B", ccf: "C" }, ICPR: { core: "B", ccf: "C" },
+    ICIP: { core: "B", ccf: "C" }, ICONIP: { core: "B", ccf: "C" },
+    "3DV": { core: "", ccf: "C" }, BIBM: { core: "", ccf: "B" },
+  },
 
   /* 2027년 개최 학회 + 2027년에 마감되는 학회 */
   upcoming: [

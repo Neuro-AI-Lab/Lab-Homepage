@@ -29,6 +29,7 @@
 | 교수님·학생·졸업생 정보 | `js/data/members.js` |
 | 논문, 특허 | `js/data/publications.js` |
 | 학회 마감일 | `js/data/conferences.js` |
+| 주요 저널 | `js/data/journals.js` |
 | 사진 | `assets/img/` 폴더 |
 | 메뉴, 맨 아래 주소·저작권 문구 | `index.html` |
 | 색, 글자 크기 등 디자인 | `css/style.css` |
@@ -41,7 +42,8 @@ js/app.js               화면 렌더링 (메뉴별 페이지, 필터, D-day 계
 js/data/site.js         소개 문구, 연구 분야, 과제, 챌린지, 뉴스, 강의, 갤러리, 연락처
 js/data/members.js      교수님·학생·졸업생 정보와 논문 저자 표기 규칙
 js/data/publications.js 국제/국내 논문, 특허 (기존 Publications 페이지에서 추출)
-js/data/conferences.js  학회 마감일 (2027 학회 + 기존 Conference 메뉴의 지난 학회)
+js/data/conferences.js  학회 마감일 (2027 학회 + 기존 Conference 메뉴의 지난 학회, 학회 등급)
+js/data/journals.js     주요 저널 (IF, 연구실 게재 수, 진행 중인 특집호 마감)
 assets/img/             로고, 배너, 구성원 사진(최대 600px로 축소), 뉴스·갤러리 사진
 ```
 

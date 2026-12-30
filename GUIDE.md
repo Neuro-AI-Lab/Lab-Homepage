@@ -26,6 +26,7 @@ NeuroAI Lab 홈페이지의 내용(뉴스, 논문, 구성원, 사진 등)을 직
 | 교수님, 재학생, 졸업생 | `js/data/members.js` |
 | 논문, 특허 | `js/data/publications.js` |
 | 학회 마감일 (Conference 메뉴) | `js/data/conferences.js` |
+| 주요 저널 (Conference 메뉴 → 주요 저널 탭) | `js/data/journals.js` |
 | 사진 파일 | `assets/img/` 폴더 |
 | 상단 메뉴, 맨 아래 주소·전화번호 | `index.html` |
 | 색, 글자 크기 등 디자인 | `css/style.css` |
@@ -197,6 +198,15 @@ NeuroAI Lab 홈페이지의 내용(뉴스, 논문, 구성원, 사진 등)을 직
 - 발표되면 날짜를 채우고 `status: "confirmed"`
 - 연구실 주요 학회면 `lab: true` → ★ 표시
 - 파일 맨 위 `updated: "..."` 날짜도 고쳐 주세요.
+- **Top-tier 표시:** 같은 파일 위쪽 `ranks` 에 등급을 적습니다. `core: "A*"` 인 학회는 자동으로 **Top-tier** 배지가 붙습니다.
+  예: `NeurIPS: { core: "A*", ccf: "A" }`. 등급이 없는 학회(국내 학회 등)는 적지 않으면 됩니다.
+
+**주요 저널 — `js/data/journals.js`**
+
+- `list` 에 기존 저널 항목을 복사해 추가합니다. IF 높은 순 정렬은 자동입니다.
+- `IF` 는 해마다(보통 6월) 바뀝니다. 저널 공식 페이지에서 확인해 고치고, 출처를 `ifSrc` 에 적어 주세요.
+- `match` 에 저널 이름 일부를 적으면, 연구실 논문 목록에서 그 저널에 낸 논문 수를 세어 '연구실 게재 N편'과 ★를 자동으로 붙입니다.
+- 특집호(special issue)는 `special` 에 제목·마감일·링크를 적습니다. 마감이 지나면 화면에서 자동으로 사라집니다.
 
 ### 3-10. 홈 첫 화면 사진 바꾸기
 
