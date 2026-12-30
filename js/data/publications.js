@@ -10,12 +10,9 @@ window.LAB_PUBLICATIONS = {
    "venue": "Biomedical Signal Processing and Control, vol. 128, p. 111281, Dec. 2026",
    "year": 2026,
    "month": 12,
-   "metrics": {
-    "IF": "5.7",
-    "JCR": "25%"
-   },
+   "metrics": {},
    "link": "https://www.sciencedirect.com/science/article/pii/S1746809426018355",
-   "text": "C.-M. Kim and Y.-S. Choi, \"STGATPhys: Adaptive spatio-temporal graph attention network for robust remote photoplethysmography \", Biomedical Signal Processing and Control, vol. 128, p. 111281, Dec. 2026 (IF: 5.7, JCR: 25%).",
+   "text": "C.-M. Kim and Y.-S. Choi, \"STGATPhys: Adaptive spatio-temporal graph attention network for robust remote photoplethysmography \", Biomedical Signal Processing and Control, vol. 128, p. 111281, Dec. 2026.",
    "src": "list",
    "id": "ij-44"
   },
@@ -37,12 +34,9 @@ window.LAB_PUBLICATIONS = {
    "venue": "Knowledge-Based Systems, vol. 352, part B, art. 116984, Oct. 2026",
    "year": 2026,
    "month": 10,
-   "metrics": {
-    "IF": "8.0",
-    "JCR": "16.0%"
-   },
+   "metrics": {},
    "link": "https://doi.org/10.1016/j.knosys.2026.116984",
-   "text": "J. Y. Lee †, D. H. Kim †, and Y.-S. Choi, \" Adversarial Graph Contrastive Learning with Topology-Aware Multimodal Fusion for Cross-Domain Emotion Recognition,\" Knowledge-Based Systems, vol. 352, part B, art. 116984, Oct. 2026 (IF: 8.0, JCR: 16.0%).",
+   "text": "J. Y. Lee †, D. H. Kim †, and Y.-S. Choi, \" Adversarial Graph Contrastive Learning with Topology-Aware Multimodal Fusion for Cross-Domain Emotion Recognition,\" Knowledge-Based Systems, vol. 352, part B, art. 116984, Oct. 2026.",
    "src": "list",
    "id": "ij-42"
   },
@@ -52,12 +46,9 @@ window.LAB_PUBLICATIONS = {
    "venue": "IEEE Signal Processing Letters, vol. 33, pp. 3631-3635, Aug. 2026",
    "year": 2026,
    "month": 8,
-   "metrics": {
-    "IF": "3.6",
-    "JCR": "38.3%"
-   },
+   "metrics": {},
    "link": "https://ieeexplore.ieee.org/document/11667235",
-   "text": "D. H. Kim and Y.-S. Choi, \"SimNeXt-EEG: Compact Motor Imagery EEG Decoding via Parameter-Free Temporal Attention and Separable Refinement\", IEEE Signal Processing Letters, vol. 33, pp. 3631-3635, Aug. 2026 (IF: 3.6, JCR: 38.3%).",
+   "text": "D. H. Kim and Y.-S. Choi, \"SimNeXt-EEG: Compact Motor Imagery EEG Decoding via Parameter-Free Temporal Attention and Separable Refinement\", IEEE Signal Processing Letters, vol. 33, pp. 3631-3635, Aug. 2026.",
    "src": "list",
    "id": "ij-41"
   },
@@ -67,12 +58,9 @@ window.LAB_PUBLICATIONS = {
    "venue": "Knowledge-based Systems, vol. 339, no. 22, art. 115638, April 2026",
    "year": 2026,
    "month": 4,
-   "metrics": {
-    "IF": "7.6",
-    "JCR": "12.5%"
-   },
+   "metrics": {},
    "link": "https://www.sciencedirect.com/science/article/pii/S0950705126003783?via%3Dihub",
-   "text": "D. H. Kim and Y.-S. Choi, \"Adaptive Semi-Supervised Graph Contrastive Representation Learning for Robust Emotion Recognition Using Electroencephalogram\", Knowledge-based Systems, vol. 339, no. 22, art. 115638, April 2026 (IF: 7.6, JCR: 12.5%).",
+   "text": "D. H. Kim and Y.-S. Choi, \"Adaptive Semi-Supervised Graph Contrastive Representation Learning for Robust Emotion Recognition Using Electroencephalogram\", Knowledge-based Systems, vol. 339, no. 22, art. 115638, April 2026.",
    "src": "list",
    "id": "ij-40"
   },
@@ -82,12 +70,9 @@ window.LAB_PUBLICATIONS = {
    "venue": "Multimedia Tools and Applications, vol. 85, issue 2, Feb. 2026",
    "year": 2026,
    "month": 2,
-   "metrics": {
-    "IF": "3.0",
-    "JCR": "27.7%"
-   },
+   "metrics": {},
    "link": "https://link.springer.com/article/10.1007/s11042-026-21298-3",
-   "text": "S. Lee and Y.-S. Choi, \"Multimodal Emotion Recognition with High-Level Feature Fusion of Audio and Text via Cross-Attention\", Multimedia Tools and Applications, vol. 85, issue 2, Feb. 2026 (IF: 3.0, JCR: 27.7%).",
+   "text": "S. Lee and Y.-S. Choi, \"Multimodal Emotion Recognition with High-Level Feature Fusion of Audio and Text via Cross-Attention\", Multimedia Tools and Applications, vol. 85, issue 2, Feb. 2026.",
    "src": "list",
    "id": "ij-39"
   },
@@ -97,12 +82,9 @@ window.LAB_PUBLICATIONS = {
    "venue": "Engineering Applications of Artificial Intelligence, vol. 161, part A, art. 111969, Dec. 2025",
    "year": 2025,
    "month": 12,
-   "metrics": {
-    "IF": "8.0",
-    "JCR": "2.5%"
-   },
+   "metrics": {},
    "link": "https://www.sciencedirect.com/science/article/pii/S0952197625019773",
-   "text": "D. H. Kim and Y.-S. Choi, \"Semi-supervised graph contrastive learning for emotion recognition based on electroencephalogram signals,\" Engineering Applications of Artificial Intelligence, vol. 161, part A, art. 111969, Dec. 2025 (IF: 8.0, JCR: 2.5%).",
+   "text": "D. H. Kim and Y.-S. Choi, \"Semi-supervised graph contrastive learning for emotion recognition based on electroencephalogram signals,\" Engineering Applications of Artificial Intelligence, vol. 161, part A, art. 111969, Dec. 2025.",
    "src": "list",
    "id": "ij-38"
   },
@@ -112,12 +94,9 @@ window.LAB_PUBLICATIONS = {
    "venue": "IEEE Sensors Journal, vol. 25, no. 22, Nov 2025",
    "year": 2025,
    "month": 11,
-   "metrics": {
-    "IF": "4.5",
-    "JCR": "19.6%"
-   },
+   "metrics": {},
    "link": "https://ieeexplore.ieee.org/abstract/document/11195977",
-   "text": "M. S. Lee, D. H. Kim, and Y.-S. Choi, \"Enhancing EEG-based Emotion Recognition Using Sparse Dynamic Graph CNN with ℓ2,1 -norm\", IEEE Sensors Journal, vol. 25, no. 22, Nov 2025 (IF: 4.5, JCR: 19.6%).",
+   "text": "M. S. Lee, D. H. Kim, and Y.-S. Choi, \"Enhancing EEG-based Emotion Recognition Using Sparse Dynamic Graph CNN with ℓ2,1 -norm\", IEEE Sensors Journal, vol. 25, no. 22, Nov 2025.",
    "src": "list",
    "id": "ij-37"
   },
@@ -127,12 +106,9 @@ window.LAB_PUBLICATIONS = {
    "venue": "Biomedical Engineering Letters, vol. 15, pp. 575-585, Apr. 2025",
    "year": 2025,
    "month": 4,
-   "metrics": {
-    "IF": "2.8",
-    "JCR": "52.8%"
-   },
+   "metrics": {},
    "link": "https://link.springer.com/article/10.1007/s13534-025-00472-w",
-   "text": "Y.-H. Jeong and Y.-S. Choi, \"Diffusion-Phys: noise-robust heart rate estimation from facial videos via diffusion models,\" Biomedical Engineering Letters, vol. 15, pp. 575-585, Apr. 2025 (IF: 2.8, JCR: 52.8%).",
+   "text": "Y.-H. Jeong and Y.-S. Choi, \"Diffusion-Phys: noise-robust heart rate estimation from facial videos via diffusion models,\" Biomedical Engineering Letters, vol. 15, pp. 575-585, Apr. 2025.",
    "src": "list",
    "id": "ij-36"
   },
@@ -142,12 +118,9 @@ window.LAB_PUBLICATIONS = {
    "venue": "Entropy, vol. 27, no. 4, p. 379, Apr. 2025",
    "year": 2025,
    "month": 4,
-   "metrics": {
-    "IF": "2.0",
-    "JCR": "45.2%"
-   },
+   "metrics": {},
    "link": "https://www.mdpi.com/1099-4300/27/4/379",
-   "text": "J.-H. Kim and Y.-S. Choi, \"Lightweight Pre-Trained Korean Language Model Based on Knowledge Distillation and Low-Rank Factorization,\" Entropy, vol. 27, no. 4, p. 379, Apr. 2025 (IF: 2.0, JCR: 45.2%).",
+   "text": "J.-H. Kim and Y.-S. Choi, \"Lightweight Pre-Trained Korean Language Model Based on Knowledge Distillation and Low-Rank Factorization,\" Entropy, vol. 27, no. 4, p. 379, Apr. 2025.",
    "src": "list",
    "id": "ij-35"
   },
@@ -157,12 +130,9 @@ window.LAB_PUBLICATIONS = {
    "venue": "Biomedical Engineering Letters, p. 1-12, June. 2024",
    "year": 2024,
    "month": 6,
-   "metrics": {
-    "IF": "2.8",
-    "JCR": "52.8%"
-   },
+   "metrics": {},
    "link": "https://link.springer.com/article/10.1007/s13534-024-00404-0",
-   "text": "S. S. Park and Y.-S. Choi, \"Spiking neural networks for physiological and speech signals: a review,\" Biomedical Engineering Letters, p. 1-12, June. 2024 (IF: 2.8, JCR: 52.8%).",
+   "text": "S. S. Park and Y.-S. Choi, \"Spiking neural networks for physiological and speech signals: a review,\" Biomedical Engineering Letters, p. 1-12, June. 2024.",
    "src": "list",
    "id": "ij-34"
   },
@@ -172,12 +142,9 @@ window.LAB_PUBLICATIONS = {
    "venue": "Mathematical Biosciences and Engineering, vol. 21, no. 4, Apr. 2024",
    "year": 2024,
    "month": 4,
-   "metrics": {
-    "IF": "2.6",
-    "JCR": "42.7%"
-   },
+   "metrics": {},
    "link": "https://www.aimspress.com/article/doi/10.3934/mbe.2024245",
-   "text": "D. H. Kim †, J.-O. Park †, D.-Y. Lee, and Y.-S. Choi, \"Multiscale distribution entropy analysis of short epileptic EEG signals, \" Mathematical Biosciences and Engineering, vol. 21, no. 4, Apr. 2024 (IF: 2.6, JCR: 42.7%).",
+   "text": "D. H. Kim †, J.-O. Park †, D.-Y. Lee, and Y.-S. Choi, \"Multiscale distribution entropy analysis of short epileptic EEG signals, \" Mathematical Biosciences and Engineering, vol. 21, no. 4, Apr. 2024.",
    "src": "list",
    "id": "ij-33"
   },
@@ -187,12 +154,9 @@ window.LAB_PUBLICATIONS = {
    "venue": "IEEE Access, vol. 12, p. 31066 - 31077, Feb. 2024",
    "year": 2024,
    "month": 2,
-   "metrics": {
-    "IF": "3.6",
-    "JCR": "35.2%"
-   },
+   "metrics": {},
    "link": "https://ieeexplore.ieee.org/document/10445153?source=authoralert",
-   "text": "C.-M. Kim and Y.-S. Choi, \"Quantifying Heart Rate Variability Using Multiscale Fuzzy Dispersion Entropy,\" IEEE Access, vol. 12, p. 31066 - 31077, Feb. 2024 (IF: 3.6, JCR: 35.2%).",
+   "text": "C.-M. Kim and Y.-S. Choi, \"Quantifying Heart Rate Variability Using Multiscale Fuzzy Dispersion Entropy,\" IEEE Access, vol. 12, p. 31066 - 31077, Feb. 2024.",
    "src": "list",
    "id": "ij-32"
   },
@@ -202,12 +166,9 @@ window.LAB_PUBLICATIONS = {
    "venue": "Electronics, vol. 13, no. 4, p. 695, Feb. 2024",
    "year": 2024,
    "month": 2,
-   "metrics": {
-    "IF": "2.6",
-    "JCR": "47.1%"
-   },
+   "metrics": {},
    "link": "https://www.mdpi.com/2079-9292/13/4/695",
-   "text": "S. Oh and Y.-S. Choi, \"Detection of Ventricular Fibrillation Using Ensemble Empirical Mode Decomposition of ECG Signals,\" Electronics, vol. 13, no. 4, p. 695, Feb. 2024 (IF: 2.6, JCR: 47.1%).",
+   "text": "S. Oh and Y.-S. Choi, \"Detection of Ventricular Fibrillation Using Ensemble Empirical Mode Decomposition of ECG Signals,\" Electronics, vol. 13, no. 4, p. 695, Feb. 2024.",
    "src": "list",
    "id": "ij-31"
   },
@@ -217,12 +178,9 @@ window.LAB_PUBLICATIONS = {
    "venue": "Entropy, vol. 25, no. 11, p. 1562, Nov. 2023",
    "year": 2023,
    "month": 11,
-   "metrics": {
-    "IF": "2.1",
-    "JCR": "38.8%"
-   },
+   "metrics": {},
    "link": "https://www.mdpi.com/1099-4300/25/11/1562",
-   "text": "Y. Kim and Y.-S. Choi, \"Multiscale Cumulative Residual Dispersion Entropy with Applications to Cardiovascular Signals,\" Entropy, vol. 25, no. 11, p. 1562, Nov. 2023 (IF: 2.1, JCR: 38.8%).",
+   "text": "Y. Kim and Y.-S. Choi, \"Multiscale Cumulative Residual Dispersion Entropy with Applications to Cardiovascular Signals,\" Entropy, vol. 25, no. 11, p. 1562, Nov. 2023.",
    "src": "list",
    "id": "ij-30"
   },
@@ -232,12 +190,9 @@ window.LAB_PUBLICATIONS = {
    "venue": "IET Electronics Letters, vol. 58, no. 16, pp. 603-605, Aug 2022",
    "year": 2022,
    "month": 8,
-   "metrics": {
-    "IF": "1.1",
-    "JCR": "87.8%"
-   },
+   "metrics": {},
    "link": "https://ietresearch.onlinelibrary.wiley.com/doi/full/10.1049/ell2.12540",
-   "text": "H.K. Lee and Y.-S. Choi, “Regularized Task-Related Component Analysis for Robust SSVEP-based Brain-Computer Interface,” IET Electronics Letters, vol. 58, no. 16, pp. 603-605, Aug 2022 (IF: 1.1, JCR: 87.8%).",
+   "text": "H.K. Lee and Y.-S. Choi, “Regularized Task-Related Component Analysis for Robust SSVEP-based Brain-Computer Interface,” IET Electronics Letters, vol. 58, no. 16, pp. 603-605, Aug 2022.",
    "src": "list",
    "id": "ij-29"
   },
@@ -247,12 +202,9 @@ window.LAB_PUBLICATIONS = {
    "venue": "Scientific Reports, no. 12, article number 14687, 2022",
    "year": 2022,
    "month": null,
-   "metrics": {
-    "IF": "4.6",
-    "JCR": "29.5%"
-   },
+   "metrics": {},
    "link": "https://doi.org/10.1038/s41598-022-18181-0",
-   "text": "J. C. Choi, H.-J. Park, J. A. Park, D. R. Kang, Y.-S. Choi, S. Choi, H. G. Lee, J.-H. Choi, I.-H. Choi, M. W. Yoon, J.-M. Lee, and J. Kim, \"The increased analgesic efficacy of cold therapy after an unsuccessful analgesic experience is associated with inferior parietal lobule activation,\" Scientific Reports, no. 12, article number 14687, 2022 (IF: 4.6, JCR: 29.5%).",
+   "text": "J. C. Choi, H.-J. Park, J. A. Park, D. R. Kang, Y.-S. Choi, S. Choi, H. G. Lee, J.-H. Choi, I.-H. Choi, M. W. Yoon, J.-M. Lee, and J. Kim, \"The increased analgesic efficacy of cold therapy after an unsuccessful analgesic experience is associated with inferior parietal lobule activation,\" Scientific Reports, no. 12, article number 14687, 2022.",
    "src": "list",
    "id": "ij-28"
   },
@@ -262,12 +214,9 @@ window.LAB_PUBLICATIONS = {
    "venue": "Sensors, vol. 21, pp. 1315-1331, Jan. 2021",
    "year": 2021,
    "month": 1,
-   "metrics": {
-    "IF": "3.8",
-    "JCR": "28.91%"
-   },
+   "metrics": {},
    "link": "https://www.mdpi.com/1424-8220/21/4/1315",
-   "text": "H.K. Lee and Y.-S. Choi, “Enhancing SSVEP-Based Brain-Computer Interface with Two-Step Task-Related Component Analysis,” Sensors, vol. 21, pp. 1315-1331, Jan. 2021 (IF: 3,8, JCR: 28.91%).",
+   "text": "H.K. Lee and Y.-S. Choi, “Enhancing SSVEP-Based Brain-Computer Interface with Two-Step Task-Related Component Analysis,” Sensors, vol. 21, pp. 1315-1331, Jan. 2021.",
    "src": "list",
    "id": "ij-27"
   },
@@ -277,12 +226,9 @@ window.LAB_PUBLICATIONS = {
    "venue": "IEEE Access, vol. 8, pp. 48761-48773, Mar. 2020",
    "year": 2020,
    "month": 3,
-   "metrics": {
-    "IF": "3.4",
-    "JCR": "34.25%"
-   },
+   "metrics": {},
    "link": "https://ieeexplore.ieee.org/document/9026972?source=authoralert",
-   "text": "D.-Y. Lee and Y.-S. Choi, “Multiscale Distribution Entropy Analysis of Heart Rate Variability Using Differential Inter-Beat Intervals,” IEEE Access, vol. 8, pp. 48761-48773, Mar. 2020 (IF: 3.4, JCR: 34.25%).",
+   "text": "D.-Y. Lee and Y.-S. Choi, “Multiscale Distribution Entropy Analysis of Heart Rate Variability Using Differential Inter-Beat Intervals,” IEEE Access, vol. 8, pp. 48761-48773, Mar. 2020.",
    "src": "list",
    "id": "ij-26"
   },
@@ -292,12 +238,9 @@ window.LAB_PUBLICATIONS = {
    "venue": "Entropy, vol. 21, no. 12, p. 1199, Dec. 2019",
    "year": 2019,
    "month": 12,
-   "metrics": {
-    "IF": "2.5",
-    "JCR": "38.24%"
-   },
+   "metrics": {},
    "link": "https://www.mdpi.com/1099-4300/21/12/1199",
-   "text": "H. K. Lee and Y.-S. Choi, “Application of Continuous Wavelet Transform and Convolutional Neural Network in Decoding Motor Imagery Brain-Computer Interface,” Entropy, vol. 21, no. 12, p. 1199, Dec. 2019 (IF: 2.5, JCR: 38.24%).",
+   "text": "H. K. Lee and Y.-S. Choi, “Application of Continuous Wavelet Transform and Convolutional Neural Network in Decoding Motor Imagery Brain-Computer Interface,” Entropy, vol. 21, no. 12, p. 1199, Dec. 2019.",
    "src": "list",
    "id": "ij-25"
   },
@@ -307,12 +250,9 @@ window.LAB_PUBLICATIONS = {
    "venue": "Entropy, vol. 20, no. 12, p. 952, Dec. 2018",
    "year": 2018,
    "month": 12,
-   "metrics": {
-    "IF": "2.4",
-    "JCR": "33.95%"
-   },
+   "metrics": {},
    "link": "https://www.mdpi.com/1099-4300/20/12/952",
-   "text": "D.-Y. Lee and Y.-S. Choi, “Multiscale Distribution Entropy Analysis of Short-Term Heart Rate Variability,” Entropy, vol. 20, no. 12, p. 952, Dec. 2018 (IF: 2.4, JCR: 33.95%).",
+   "text": "D.-Y. Lee and Y.-S. Choi, “Multiscale Distribution Entropy Analysis of Short-Term Heart Rate Variability,” Entropy, vol. 20, no. 12, p. 952, Dec. 2018.",
    "src": "list",
    "id": "ij-24"
   },
@@ -322,12 +262,9 @@ window.LAB_PUBLICATIONS = {
    "venue": "Cluster Computing, Vol. 19, Issue 4, pp. 2305-2314, Dec. 2016",
    "year": 2016,
    "month": 12,
-   "metrics": {
-    "IF": "2.0",
-    "JCR": "30.29%"
-   },
+   "metrics": {},
    "link": "https://link.springer.com/article/10.1007/s10586-016-0648-8",
-   "text": "Y.-S. Choi, K. Hyun, and J.-Y. Choi, “Assessing Multiscale Permutation Entropy for Short Electroencephalogam Recordings,\" Cluster Computing, Vol. 19, Issue 4, pp. 2305-2314, Dec. 2016 (IF: 2.0, JCR: 30.29%).",
+   "text": "Y.-S. Choi, K. Hyun, and J.-Y. Choi, “Assessing Multiscale Permutation Entropy for Short Electroencephalogam Recordings,\" Cluster Computing, Vol. 19, Issue 4, pp. 2305-2314, Dec. 2016.",
    "src": "list",
    "id": "ij-23"
   },
@@ -337,12 +274,9 @@ window.LAB_PUBLICATIONS = {
    "venue": "Acta Anaesthesiologica Scandinavica, Vol. 60, No. 1, pp. 117-127, Jan. 2016",
    "year": 2016,
    "month": 1,
-   "metrics": {
-    "IF": "2.4",
-    "JCR": "43.55%"
-   },
+   "metrics": {},
    "link": "https://onlinelibrary.wiley.com/doi/full/10.1111/aas.12607",
-   "text": "J. C. Choi, J. Kim, E. Kang, J.-H. Choi, W. Y. Park, Y.-S. Choi, J. Cha, C. Han, S. K. Park, M. H. Kim, G. H. Lee, H.-J. Do, S. W. Jung, and J.-M. Lee, “Step-down vs. step-up noxious stimulation: differential effects on pain perception and patterns of brain activation,” Acta Anaesthesiologica Scandinavica, Vol. 60, No. 1, pp. 117-127, Jan. 2016 (IF: 2.4, JCR: 43.55%).",
+   "text": "J. C. Choi, J. Kim, E. Kang, J.-H. Choi, W. Y. Park, Y.-S. Choi, J. Cha, C. Han, S. K. Park, M. H. Kim, G. H. Lee, H.-J. Do, S. W. Jung, and J.-M. Lee, “Step-down vs. step-up noxious stimulation: differential effects on pain perception and patterns of brain activation,” Acta Anaesthesiologica Scandinavica, Vol. 60, No. 1, pp. 117-127, Jan. 2016.",
    "src": "list",
    "id": "ij-22"
   },
@@ -352,12 +286,9 @@ window.LAB_PUBLICATIONS = {
    "venue": "IEICE Transactions on Information and Systems, Vol. E98-D, No. 10, pp. 1879-1883, Oct. 2015",
    "year": 2015,
    "month": 10,
-   "metrics": {
-    "IF": "0.2",
-    "JCR": "95.75%"
-   },
+   "metrics": {},
    "link": "https://search.ieice.org/bin/summary.php?id=e98-d_10_1879",
-   "text": "Y.-S. Choi, “Robust Subband Adaptive Filtering Against Impulsive Noise,” IEICE Transactions on Information and Systems, Vol. E98-D, No. 10, pp. 1879-1883, Oct. 2015 (IF: 0.2, JCR: 95.75%).",
+   "text": "Y.-S. Choi, “Robust Subband Adaptive Filtering Against Impulsive Noise,” IEICE Transactions on Information and Systems, Vol. E98-D, No. 10, pp. 1879-1883, Oct. 2015.",
    "src": "list",
    "id": "ij-21"
   },
@@ -367,12 +298,9 @@ window.LAB_PUBLICATIONS = {
    "venue": "BioMed Research International, Volume 2015 (2015), Article ID 830926, Aug. 2015",
    "year": 2015,
    "month": 8,
-   "metrics": {
-    "IF": "2.1",
-    "JCR": "50.62%"
-   },
+   "metrics": {},
    "link": "https://www.hindawi.com/journals/bmri/2015/830926/",
-   "text": "Y.-S. Choi, “Information-Theoretical Quantifier of Brain Rhythm Based on Data-Driven Multiscale Representation,” BioMed Research International, Volume 2015 (2015), Article ID 830926, Aug. 2015 (IF: 2.1, JCR: 50.62%).",
+   "text": "Y.-S. Choi, “Information-Theoretical Quantifier of Brain Rhythm Based on Data-Driven Multiscale Representation,” BioMed Research International, Volume 2015 (2015), Article ID 830926, Aug. 2015.",
    "src": "list",
    "id": "ij-20"
   },
@@ -382,12 +310,9 @@ window.LAB_PUBLICATIONS = {
    "venue": "IEICE Transactions on Fundamentals of Electronics, Communications and Computer Sciences, Vol. 97-A, No. 10, pp. 2074-2078, Oct. 2014",
    "year": 2014,
    "month": 10,
-   "metrics": {
-    "IF": "0.2",
-    "JCR": "92.97%"
-   },
+   "metrics": {},
    "link": "https://search.ieice.org/bin/summary.php?id=e97-a_10_2074",
-   "text": "K.-H. Kim, Y.-S. Choi, S.-E. Kim, and W.-J. Song, \"A Low-Complexity Complementary Pair Affine Projection Adaptive Filter,\" IEICE Transactions on Fundamentals of Electronics, Communications and Computer Sciences, Vol. 97-A, No. 10, pp. 2074-2078, Oct. 2014 (IF: 0.2, JCR: 92.97%).",
+   "text": "K.-H. Kim, Y.-S. Choi, S.-E. Kim, and W.-J. Song, \"A Low-Complexity Complementary Pair Affine Projection Adaptive Filter,\" IEICE Transactions on Fundamentals of Electronics, Communications and Computer Sciences, Vol. 97-A, No. 10, pp. 2074-2078, Oct. 2014.",
    "src": "list",
    "id": "ij-19"
   },
@@ -397,12 +322,9 @@ window.LAB_PUBLICATIONS = {
    "venue": "Journal of Applied Mathematics, Vol. 2014, Article ID 704231, May 2014",
    "year": 2014,
    "month": 5,
-   "metrics": {
-    "IF": "0.7",
-    "JCR": "51.59%"
-   },
+   "metrics": {},
    "link": "https://www.hindawi.com/journals/jam/2014/704231/abs/",
-   "text": "Y.-S. Choi, \"A New Subband Adaptive Filtering Algorithm for Sparse System Identification with Impulsive Noise,\" Journal of Applied Mathematics, Vol. 2014, Article ID 704231, May 2014 (IF: 0.7, JCR: 51.59%).",
+   "text": "Y.-S. Choi, \"A New Subband Adaptive Filtering Algorithm for Sparse System Identification with Impulsive Noise,\" Journal of Applied Mathematics, Vol. 2014, Article ID 704231, May 2014.",
    "src": "list",
    "id": "ij-18"
   },
@@ -412,12 +334,9 @@ window.LAB_PUBLICATIONS = {
    "venue": "IEICE Transactions on Information and Systems, Vol. 97-D, No. 5, pp. 1398-1401, May 2014",
    "year": 2014,
    "month": 5,
-   "metrics": {
-    "IF": "0.2",
-    "JCR": "96.04%"
-   },
+   "metrics": {},
    "link": "https://search.ieice.org/bin/summary.php?id=e97-d_5_1398",
-   "text": "Y.-S. Choi, \"Adaptive Subscale Analysis Based Quantification of EEG,\" IEICE Transactions on Information and Systems, Vol. 97-D, No. 5, pp. 1398-1401, May 2014 (IF: 0.2, JCR: 96.04%).",
+   "text": "Y.-S. Choi, \"Adaptive Subscale Analysis Based Quantification of EEG,\" IEICE Transactions on Information and Systems, Vol. 97-D, No. 5, pp. 1398-1401, May 2014.",
    "src": "list",
    "id": "ij-17"
   },
@@ -427,12 +346,9 @@ window.LAB_PUBLICATIONS = {
    "venue": "IEICE Transactions on Information and Systems, Vol. E97-D, No.4, pp.964-967, Apr. 2014",
    "year": 2014,
    "month": 4,
-   "metrics": {
-    "IF": "0.2",
-    "JCR": "96.04%"
-   },
+   "metrics": {},
    "link": "https://search.ieice.org/bin/summary.php?id=e97-d_4_964",
-   "text": "Y.-S. Choi, \"Sparsity Regularized Affine Projection Adaptive Filtering for System Identification,\" IEICE Transactions on Information and Systems, Vol. E97-D, No.4, pp.964-967, Apr. 2014 (IF: 0.2, JCR: 96.04%).",
+   "text": "Y.-S. Choi, \"Sparsity Regularized Affine Projection Adaptive Filtering for System Identification,\" IEICE Transactions on Information and Systems, Vol. E97-D, No.4, pp.964-967, Apr. 2014.",
    "src": "list",
    "id": "ij-16"
   },
@@ -442,12 +358,9 @@ window.LAB_PUBLICATIONS = {
    "venue": "Mathematical Problems in Engineering, Vol. 2013, Article ID 601623, Nov. 2013",
    "year": 2013,
    "month": 11,
-   "metrics": {
-    "IF": "1.1",
-    "JCR": "37.36%"
-   },
+   "metrics": {},
    "link": "https://www.hindawi.com/journals/mpe/2013/601623/abs/",
-   "text": "Y.-S. Choi, \"Subband Adaptive Filtering with L1-norm Constraint for Sparse System Identification,\" Mathematical Problems in Engineering, Vol. 2013, Article ID 601623, Nov. 2013 (IF: 1.1, JCR: 37.36%).",
+   "text": "Y.-S. Choi, \"Subband Adaptive Filtering with L1-norm Constraint for Sparse System Identification,\" Mathematical Problems in Engineering, Vol. 2013, Article ID 601623, Nov. 2013.",
    "src": "list",
    "id": "ij-15"
   },
@@ -457,12 +370,9 @@ window.LAB_PUBLICATIONS = {
    "venue": "IEICE Transactions on Fundamentals of Electronics, Communications and Computer Sciences, Vol. E96-A, No. 6, pp. 1482-1487, June 2013",
    "year": 2013,
    "month": 6,
-   "metrics": {
-    "IF": "0.2",
-    "JCR": "94.15%"
-   },
+   "metrics": {},
    "link": "https://www.jstage.jst.go.jp/article/transfun/E96.A/6/E96.A_1482/_article/-char/ja/",
-   "text": "S.-E. Kim, Y.-S. Choi, J.-W. Lee, and W.-J. Song, \"Partial-Update Normalized Sign LMS Algorithm Employing Sparse Updates,\" IEICE Transactions on Fundamentals of Electronics, Communications and Computer Sciences, Vol. E96-A, No. 6, pp. 1482-1487, June 2013 (IF: 0.2, JCR: 94.15%).",
+   "text": "S.-E. Kim, Y.-S. Choi, J.-W. Lee, and W.-J. Song, \"Partial-Update Normalized Sign LMS Algorithm Employing Sparse Updates,\" IEICE Transactions on Fundamentals of Electronics, Communications and Computer Sciences, Vol. E96-A, No. 6, pp. 1482-1487, June 2013.",
    "src": "list",
    "id": "ij-14"
   },
@@ -472,12 +382,9 @@ window.LAB_PUBLICATIONS = {
    "venue": "IEEE Transactions on Circuits and Systems II, Vol. 60, No. 2, pp. 101-105, Feb. 2013",
    "year": 2013,
    "month": 2,
-   "metrics": {
-    "IF": "1.2",
-    "JCR": "52.62%"
-   },
+   "metrics": {},
    "link": "https://ieeexplore.ieee.org/abstract/document/6477100",
-   "text": "M.-K. Song, S.-E. Kim, Y.-S. Choi, and W.-J. Song, \"Selective Normalized Subband Adaptive Filter with Subband Extension,\" IEEE Transactions on Circuits and Systems II, Vol. 60, No. 2, pp. 101-105, Feb. 2013 (IF: 1.2, JCR: 52.62%).",
+   "text": "M.-K. Song, S.-E. Kim, Y.-S. Choi, and W.-J. Song, \"Selective Normalized Subband Adaptive Filter with Subband Extension,\" IEEE Transactions on Circuits and Systems II, Vol. 60, No. 2, pp. 101-105, Feb. 2013.",
    "src": "list",
    "id": "ij-13"
   },
@@ -487,12 +394,9 @@ window.LAB_PUBLICATIONS = {
    "venue": "Electronics letters, Vol. 48, No. 19, pp. 1274-1276, Sep. 2012",
    "year": 2012,
    "month": 9,
-   "metrics": {
-    "IF": "1.0",
-    "JCR": "52.47%"
-   },
+   "metrics": {},
    "link": "https://digital-library.theiet.org/content/journals/10.1049/el.2012.1762",
-   "text": "Y.-S. Choi, \"Affine Projection Adaptive Algorithm with Adaptive Error Constraint,\" Electronics letters, Vol. 48, No. 19, pp. 1274-1276, Sep. 2012 (IF: 1.0, JCR: 52.47%).",
+   "text": "Y.-S. Choi, \"Affine Projection Adaptive Algorithm with Adaptive Error Constraint,\" Electronics letters, Vol. 48, No. 19, pp. 1274-1276, Sep. 2012.",
    "src": "list",
    "id": "ij-12"
   },
@@ -502,12 +406,9 @@ window.LAB_PUBLICATIONS = {
    "venue": "IEICE Transactions on Fundamentals of Electronics, Communications and Computer Sciences, Vol. 95, No. 6, pp. 1084-1087, June 2012",
    "year": 2012,
    "month": 6,
-   "metrics": {
-    "IF": "0.2",
-    "JCR": "92.39%"
-   },
+   "metrics": {},
    "link": "https://search.ieice.org/bin/summary.php?id=e95-a_6_1084",
-   "text": "Y.-S. Choi, and W.-J. Song, \"Noise Constrained Data-reusing Adaptive Algorithms for System Identification,\" IEICE Transactions on Fundamentals of Electronics, Communications and Computer Sciences, Vol. 95, No. 6, pp. 1084-1087, June 2012 (IF: 0.2, JCR: 92.39%).",
+   "text": "Y.-S. Choi, and W.-J. Song, \"Noise Constrained Data-reusing Adaptive Algorithms for System Identification,\" IEICE Transactions on Fundamentals of Electronics, Communications and Computer Sciences, Vol. 95, No. 6, pp. 1084-1087, June 2012.",
    "src": "list",
    "id": "ij-11"
   },
@@ -517,12 +418,9 @@ window.LAB_PUBLICATIONS = {
    "venue": "Electronics Letters, Vol. 48, No. 8, pp. 432-434, Apr. 2012",
    "year": 2012,
    "month": 4,
-   "metrics": {
-    "IF": "1.0",
-    "JCR": "52.47%"
-   },
+   "metrics": {},
    "link": "https://digital-library.theiet.org/content/journals/10.1049/el.2012.0199",
-   "text": "Y.-S. Choi, S.-E. Kim, and W.-J. Song, \"Noise Robust Normalized Subband Adaptive Filtering,\" Electronics Letters, Vol. 48, No. 8, pp. 432-434, Apr. 2012 (IF: 1.0, JCR: 52.47%).",
+   "text": "Y.-S. Choi, S.-E. Kim, and W.-J. Song, \"Noise Robust Normalized Subband Adaptive Filtering,\" Electronics Letters, Vol. 48, No. 8, pp. 432-434, Apr. 2012.",
    "src": "list",
    "id": "ij-10"
   },
@@ -532,12 +430,9 @@ window.LAB_PUBLICATIONS = {
    "venue": "IEEE Transactions on Circuits and Systems II, Vol. 58, No.11, pp. 763-767, Nov. 2011",
    "year": 2011,
    "month": 11,
-   "metrics": {
-    "IF": "1.4",
-    "JCR": "35.71%"
-   },
+   "metrics": {},
    "link": "https://ieeexplore.ieee.org/abstract/document/6080720",
-   "text": "K.-H. Kim, Y.-S. Choi, S.-E. Kim, and W.-J. Song, \"An Affine Projection Algorithm with Periodically Evolved Update Interval,\" IEEE Transactions on Circuits and Systems II, Vol. 58, No.11, pp. 763-767, Nov. 2011 (IF: 1.4, JCR: 35.71%).",
+   "text": "K.-H. Kim, Y.-S. Choi, S.-E. Kim, and W.-J. Song, \"An Affine Projection Algorithm with Periodically Evolved Update Interval,\" IEEE Transactions on Circuits and Systems II, Vol. 58, No.11, pp. 763-767, Nov. 2011.",
    "src": "list",
    "id": "ij-9"
   },
@@ -547,12 +442,9 @@ window.LAB_PUBLICATIONS = {
    "venue": "Soft Matter, Vol. 7, Issue. 21, pp. 10025-10031, Nov. 2011",
    "year": 2011,
    "month": 11,
-   "metrics": {
-    "IF": "4.4",
-    "JCR": "7.74%"
-   },
+   "metrics": {},
    "link": "https://pubs.rsc.org/en/content/articlehtml/2011/sm/c1sm05894k",
-   "text": "N. S. Baek, Y. H. Kim, Y. H. Han, B. J. Lee, T.-D. Kim, S.-T. Kim, Y.-S. Choi, G. H. Kim, M.-A. Chung, and S.-D. Jung, \"Facile Photopatterning of Polyfluorene for Patterned Neuronal Networks,\" Soft Matter, Vol. 7, Issue. 21, pp. 10025-10031, Nov. 2011 (IF: 4.4, JCR: 7.74%).",
+   "text": "N. S. Baek, Y. H. Kim, Y. H. Han, B. J. Lee, T.-D. Kim, S.-T. Kim, Y.-S. Choi, G. H. Kim, M.-A. Chung, and S.-D. Jung, \"Facile Photopatterning of Polyfluorene for Patterned Neuronal Networks,\" Soft Matter, Vol. 7, Issue. 21, pp. 10025-10031, Nov. 2011.",
    "src": "list",
    "id": "ij-8"
   },
@@ -562,12 +454,9 @@ window.LAB_PUBLICATIONS = {
    "venue": "IEEE Transactions on Neural Systems and Rehabilitation Engineering, Vol. 19, No. 2, pp. 204-212, Apr. 2011",
    "year": 2011,
    "month": 4,
-   "metrics": {
-    "IF": "3.4",
-    "JCR": "5.65%"
-   },
+   "metrics": {},
    "link": "https://ieeexplore.ieee.org/abstract/document/5664798",
-   "text": "D. Lewitus, J. Vogelstein, Y.-S. Choi, J. Kohn, and X. Xia, \"Designing Tyrosine-derived Polycarbonate Polymers for Biodegradable Regenerative Type Neural Interface with Regenerated Peripheral Nerve Fibers,\" IEEE Transactions on Neural Systems and Rehabilitation Engineering, Vol. 19, No. 2, pp. 204-212, Apr. 2011 (IF: 3.4, JCR: 5.65%).",
+   "text": "D. Lewitus, J. Vogelstein, Y.-S. Choi, J. Kohn, and X. Xia, \"Designing Tyrosine-derived Polycarbonate Polymers for Biodegradable Regenerative Type Neural Interface with Regenerated Peripheral Nerve Fibers,\" IEEE Transactions on Neural Systems and Rehabilitation Engineering, Vol. 19, No. 2, pp. 204-212, Apr. 2011.",
    "src": "list",
    "id": "ij-7"
   },
@@ -577,12 +466,9 @@ window.LAB_PUBLICATIONS = {
    "venue": "IEEE Transactions on Biomedical Engineering, Vol. 57, No. 11, pp. 2771-2777, Nov. 2010",
    "year": 2010,
    "month": 11,
-   "metrics": {
-    "IF": "1.8",
-    "JCR": "29.86%"
-   },
+   "metrics": {},
    "link": "https://ieeexplore.ieee.org/abstract/document/5462875",
-   "text": "Y.-S. Choi, M. K., X. Jia, and N. V. Thakor, \"Quantifying Time-varying Multiunit Neural Activity using Entropy based Measures,\" IEEE Transactions on Biomedical Engineering, Vol. 57, No. 11, pp. 2771-2777, Nov. 2010 (IF: 1.8, JCR: 29.86%).",
+   "text": "Y.-S. Choi, M. K., X. Jia, and N. V. Thakor, \"Quantifying Time-varying Multiunit Neural Activity using Entropy based Measures,\" IEEE Transactions on Biomedical Engineering, Vol. 57, No. 11, pp. 2771-2777, Nov. 2010.",
    "src": "list",
    "id": "ij-6"
   },
@@ -592,12 +478,9 @@ window.LAB_PUBLICATIONS = {
    "venue": "IEEE Signal Processing Letters, Vol. 17, No. 3, pp. 245-248, Mar. 2010",
    "year": 2010,
    "month": 3,
-   "metrics": {
-    "IF": "1.4",
-    "JCR": "36.94%"
-   },
+   "metrics": {},
    "link": "https://ieeexplore.ieee.org/abstract/document/5350743",
-   "text": "S.-E. Kim, Y.-S. Choi, M.-K. Song, and W.-J. Song, \"A Subband Adaptive Filtering Algorithm Employing Dynamic Selection of Subband Filters,\" IEEE Signal Processing Letters, Vol. 17, No. 3, pp. 245-248, Mar. 2010 (IF: 1.4, JCR: 36.94%).",
+   "text": "S.-E. Kim, Y.-S. Choi, M.-K. Song, and W.-J. Song, \"A Subband Adaptive Filtering Algorithm Employing Dynamic Selection of Subband Filters,\" IEEE Signal Processing Letters, Vol. 17, No. 3, pp. 245-248, Mar. 2010.",
    "src": "list",
    "id": "ij-5"
   },
@@ -607,12 +490,9 @@ window.LAB_PUBLICATIONS = {
    "venue": "IEEE Transactions on Circuits and Systems II, Vol. 54, No. 12, pp. 1087-1091, Dec. 2007",
    "year": 2007,
    "month": 12,
-   "metrics": {
-    "IF": "1.1",
-    "JCR": "33.26%"
-   },
+   "metrics": {},
    "link": "https://ieeexplore.ieee.org/abstract/document/4358647",
-   "text": "Y.-S. Choi, H.-C. Shing, and W.-J. Song, \"Adaptive Regularization Matrix for Affine Projection Algorithm,\" IEEE Transactions on Circuits and Systems II, Vol. 54, No. 12, pp. 1087-1091, Dec. 2007 (IF: 1.1, JCR: 33.26%).",
+   "text": "Y.-S. Choi, H.-C. Shing, and W.-J. Song, \"Adaptive Regularization Matrix for Affine Projection Algorithm,\" IEEE Transactions on Circuits and Systems II, Vol. 54, No. 12, pp. 1087-1091, Dec. 2007.",
    "src": "list",
    "id": "ij-4"
   },
@@ -622,12 +502,9 @@ window.LAB_PUBLICATIONS = {
    "venue": "IEEE Transactions on Circuits and Systems II, Vol. 54, No. 12, pp. 1092-1096, Dec. 2007",
    "year": 2007,
    "month": 12,
-   "metrics": {
-    "IF": "1.1",
-    "JCR": "33.26%"
-   },
+   "metrics": {},
    "link": "https://ieeexplore.ieee.org/abstract/document/4358650",
-   "text": "J.-E. Lee, Y.-S. Choi, and W.-J. Song, \"A Low Complexity L_infty-norm Adaptive Filtering Algorithm,\" IEEE Transactions on Circuits and Systems II, Vol. 54, No. 12, pp. 1092-1096, Dec. 2007 (IF: 1.1, JCR: 33.26%).",
+   "text": "J.-E. Lee, Y.-S. Choi, and W.-J. Song, \"A Low Complexity L_infty-norm Adaptive Filtering Algorithm,\" IEEE Transactions on Circuits and Systems II, Vol. 54, No. 12, pp. 1092-1096, Dec. 2007.",
    "src": "list",
    "id": "ij-3"
   },
@@ -637,12 +514,9 @@ window.LAB_PUBLICATIONS = {
    "venue": "IEEE Transactions on Circuits and Systems II, Vol. 54, No. 8, pp. 695-699, Aug. 2007",
    "year": 2007,
    "month": 8,
-   "metrics": {
-    "IF": "1.1",
-    "JCR": "33.26%"
-   },
+   "metrics": {},
    "link": "https://ieeexplore.ieee.org/abstract/document/4277927",
-   "text": "J.-C. Kwon, Y.-S. Choi, and W.-J. Song, \"Equation-Error Adaptive IIR Filtering Based on Data Reuse,\" IEEE Transactions on Circuits and Systems II, Vol. 54, No. 8, pp. 695-699, Aug. 2007 (IF: 1.1, JCR: 33.26%).",
+   "text": "J.-C. Kwon, Y.-S. Choi, and W.-J. Song, \"Equation-Error Adaptive IIR Filtering Based on Data Reuse,\" IEEE Transactions on Circuits and Systems II, Vol. 54, No. 8, pp. 695-699, Aug. 2007.",
    "src": "list",
    "id": "ij-2"
   },
@@ -652,12 +526,9 @@ window.LAB_PUBLICATIONS = {
    "venue": "IEEE Transactions on Circuits and Systems II, Vol. 53, No. 7, pp. 627--631, Aug. 2006",
    "year": 2006,
    "month": 8,
-   "metrics": {
-    "IF": "0.9",
-    "JCR": "39.08%"
-   },
+   "metrics": {},
    "link": "https://ieeexplore.ieee.org/abstract/document/1683969",
-   "text": "Y.-S. Choi, H.-C. Shing, and W.-J. Song, \"Robust Regularization for Normalized LMS Algorithms,\" IEEE Transactions on Circuits and Systems II, Vol. 53, No. 7, pp. 627--631, Aug. 2006 (IF: 0.9, JCR: 39.08%).",
+   "text": "Y.-S. Choi, H.-C. Shing, and W.-J. Song, \"Robust Regularization for Normalized LMS Algorithms,\" IEEE Transactions on Circuits and Systems II, Vol. 53, No. 7, pp. 627--631, Aug. 2006.",
    "src": "list",
    "id": "ij-1"
   }

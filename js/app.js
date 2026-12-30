@@ -83,8 +83,6 @@
 
   function pubItem(p, no) {
     const metrics = [];
-    if (p.metrics && p.metrics.IF) metrics.push(`<span class="metric">IF <b>${esc(p.metrics.IF)}</b></span>`);
-    if (p.metrics && p.metrics.JCR) metrics.push(`<span class="metric">JCR <b>${esc(p.metrics.JCR)}</b></span>`);
     if (p.metrics && p.metrics.AR) metrics.push(`<span class="metric">채택률 <b>${esc(p.metrics.AR)}</b></span>`);
     if (p.award) metrics.push(`<span class="metric award">${esc(p.award)}</span>`);
     if (p.lab === false) metrics.push(`<span class="metric">연구실 합류 전 논문</span>`);
@@ -141,7 +139,9 @@
     return { cls, label: days === 0 ? "D-Day" : `D-${days}`, sub: days < 7 ? `${hours}시간 남음` : "" , days };
   }
   const AREA = { ML: "ML·AI", CV: "Vision", SP: "음성·신호", BIO: "의공학·헬스케어", NLP: "NLP", HCI: "HCI", DM: "데이터마이닝", RO: "로보틱스", KR: "국내학회" };
-  const STATUS = { confirmed: "확정", tentative: "잠정", tba: "미공지", legacy: "기존 목록" };
+  /* 확정된 학회는 따로 표시하지 않고, 확정되지 않은 것만 배지로 표시 */
+  const STATUS = { confirmed: "", tentative: "미확정", tba: "미공지", legacy: "기존 목록" };
+  const stBadge = (c) => (STATUS[c.status] ? ` <span class="st ${c.status}">${STATUS[c.status]}</span>` : "");
   /* deadline이 비어 있으면 마감일 미공지(tba)로 다룸 */
   CONF.upcoming.forEach((c) => { c.d = c.deadline ? new Date(c.deadline) : null; c.a = c.abstract ? new Date(c.abstract) : null; if (!c.d) c.status = "tba"; });
   CONF.legacy.forEach((c) => { c.d = new Date(c.deadline); c.status = "legacy"; });
@@ -172,7 +172,7 @@
       <div class="dday ${dd.cls}">${dd.label}${dd.sub ? `<small>${dd.sub}</small>` : ""}</div>
       <div>
         <div class="nm"><b>${esc(c.short)} ${esc(c.year)}${c.lab ? ' <span class="star" title="연구실 주요 학회">★</span>' : ""}</b>${topBadge(c)}
-          ${tba ? "" : `<span class="st ${c.status}">${STATUS[c.status] || ""}</span>`}${areas}</div>
+          ${tba ? "" : stBadge(c)}${areas}</div>
         ${c.full ? `<div class="full">${esc(c.full)}</div>` : ""}
         <div class="info"><span><span class="muted">개최</span> ${esc(c.confDate || "미정")}</span><span><span class="muted">장소</span> ${esc(c.place || "미정")}</span>${rankStr(c.rank) ? `<span><span class="muted">등급</span> ${esc(rankStr(c.rank))}</span>` : ""}</div>
         ${c.note ? `<div class="note">※ ${esc(c.note)}</div>` : ""}
@@ -255,7 +255,7 @@
         <ul class="mini-dl">
           ${upcoming.map((c) => { const dd = dday(c.d); return `<li>
             <span class="dday ${dd.cls}">${dd.label}</span>
-            <span><b>${esc(c.short)} ${c.year}</b>${c.lab ? ' <span class="star" title="연구실 주요 학회">★</span>' : ""}${topBadge(c)} <span class="st ${c.status}">${STATUS[c.status]}</span><br><span class="s">${esc(c.place || "")}</span></span>
+            <span><b>${esc(c.short)} ${c.year}</b>${c.lab ? ' <span class="star" title="연구실 주요 학회">★</span>' : ""}${topBadge(c)}${stBadge(c)}<br><span class="s">${esc(c.place || "")}</span></span>
             <span class="k">${kstDate(c.d)}<br><span class="s">${kstTime(c.d)} KST</span></span></li>`; }).join("")}
         </ul>
       </div>
@@ -608,7 +608,7 @@
             </div></div>` : `<div class="next-card"><div><h3>예정된 마감이 없습니다</h3></div></div>`}
           <div class="legend">
             <div class="lg-row"><b>D-day</b><span class="dday u1">7일 미만</span><span class="dday u2">30일 미만</span><span class="dday u3">90일 미만</span><span class="dday u4">90일 이상</span></div>
-            <div class="lg-row"><b>일정</b><span class="g"><span class="st confirmed">확정</span>공식 발표</span><span class="g"><span class="st tentative">잠정</span>비공식, 잠정</span><span class="g"><span class="st tba">미공지</span>마감일 발표 전</span></div>
+            <div class="lg-row"><b>일정</b><span class="g"><span class="st tentative">미확정</span>잠정 공지·비공식</span><span class="g"><span class="st tba">미공지</span>마감일 발표 전</span><span class="g muted">표시 없음: 공식 확정</span></div>
             <div class="lg-row"><b><span class="star">★</span></b><span>연구실이 최근 논문을 냈거나 준비 중인 학회</span></div>
             <div class="lg-row"><b><span class="top">Top-tier</span></b><span>CORE 등급 A* 학회 (CORE: 호주 컴퓨터 학회 평가, A* = 최상위)</span></div>
           </div>
@@ -696,7 +696,7 @@
         const items = list.filter((c) => kstYM(c.d).m === i + 1).sort((a, b) => a.d - b.d);
         const isNow = curYM.y === 2027 && curYM.m === i + 1;
         return `<div class="ym${isNow ? " now" : ""}"><h4>${i + 1}월<span>${items.length ? items.length + "개" : ""}</span></h4>
-          ${items.length ? `<ul>${items.map((c) => `<li class="${c.d < n ? "past" : ""}"><span class="d">${kstParts(c.d).day}일</span><span>${c.lab ? '<span class="star">★</span> ' : ""}${esc(c.short)}${c.top ? ' <span class="top sm" title="CORE A*">T</span>' : ""} ${c.year !== 2027 ? `<span class="e">'${String(c.year).slice(2)}</span>` : ""}${c.status === "tentative" ? ' <span class="e">(잠정)</span>' : ""}</span></li>`).join("")}</ul>` : `<div class="none">—</div>`}</div>`;
+          ${items.length ? `<ul>${items.map((c) => `<li class="${c.d < n ? "past" : ""}"><span class="d">${kstParts(c.d).day}일</span><span>${c.lab ? '<span class="star">★</span> ' : ""}${esc(c.short)}${c.top ? ' <span class="top sm" title="CORE A*">T</span>' : ""} ${c.year !== 2027 ? `<span class="e">'${String(c.year).slice(2)}</span>` : ""}${c.status === "tentative" ? ' <span class="e">(미확정)</span>' : ""}</span></li>`).join("")}</ul>` : `<div class="none">—</div>`}</div>`;
       }).join("")}</div>`;
     } else if (confState.tab === "jr") {
       box.innerHTML = journalsHTML();
